@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # future-intern-mini-CRM
 a mini CRM project as a task-3 in future intern internship
 =======
@@ -40,4 +40,6 @@ See `docs/API.md` for endpoints and `docs/DEPLOYMENT.md` for deploying to Vercel
 
 ## Theme
 Cloud White palette — `#fafbfc / #e8ecf1 / #94a3b8 / #3b82f6`. Toggle dark mode from the topbar.
->>>>>>> master
+=======
+
+
